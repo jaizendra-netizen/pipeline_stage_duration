@@ -1,0 +1,9 @@
+deal,stage,entered,exited
+d1,discovery,2026-10-01,2026-10-08
+d1,proposal,2026-10-08,2026-10-30
+d2,discovery,2026-10-05,2026-10-19
+d2,proposal,2026-10-19,2026-11-20
+d3,discovery,2026-10-12,2026-10-16
+d3,proposal,2026-10-16,2026-11-05
+d3,negotiation,2026-11-05,
+d4,discovery,2026-11-01,
