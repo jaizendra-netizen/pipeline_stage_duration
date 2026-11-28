@@ -1,0 +1,10 @@
+{
+  "name": "pipelinestageduration",
+  "description": "Elixir library and Mix task: average, median and longest days deals spend in each pipeline stage from a stage-history CSV.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
